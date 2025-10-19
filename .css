@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <title>Onedio</title>
+<head>
+    <style>
+        body {
+            background-color: thistle;
+        }
+    </style>
+</head>
+<body>
+    <b>-Hİ EVERBODY-</b>
+    <br><br><br>
+    <label for="name"><i><b>İsminizi Giriniz</b></i></label>
+    <input name="name" id="name" type="text">
+    <br> <br> <br> 
+    <input type="radio">
+    <img src="https://pbs.twimg.com/profile_images/441438607828451328/g24eSR4S_400x400.jpeg" width="200" height="200">
+    <input type="radio">
+    <img src="https://i.pinimg.com/originals/f3/e0/c1/f3e0c19f421c229124c996c24ac0a4f8.jpg" width="200" height="200"><br><br>
+    <input type="radio">
+    <img src="https://i4.hurimg.com/i/hurriyet/75/750x0/5d790fa345d2a023a0d86104.jpg" width="200" height="200">
+    <input type="radio">
+    <img src="https://img-s2.onedio.com/id-61a72e88e30f0b2820cc72b4/rev-0/w-620/f-jpg/s-95312ecb310635f534d1f7e0457d7941eee71097.jpg" width="200" height="200">
+    <input type="submit" name="Gönder">
+</body>
+</html>
